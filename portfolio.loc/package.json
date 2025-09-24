@@ -1,0 +1,12 @@
+{
+  "name": "portfolio.loc",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test"
+  },
+  "devDependencies": {
+    "vite": "^7.0.6"
+  }
+}
